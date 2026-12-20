@@ -1,13 +1,13 @@
 {
   "package": {
-    "downloadUrl": "https://github.com/MadeByGoodTools/TubeyRoll/releases/download/v32.47-tubeyroll.30-beta/TubeyRoll-Firestick-v2467-debug.apk"
+    "downloadUrl": "https://github.com/MadeByGoodTools/TubeyRoll/releases/download/v32.99-tubeyroll.31-beta/TubeyRoll-Firestick-v2468-debug.apk"
   },
-  "32.47-tubeyroll.30": {
-    "versionCode": 2467,
+  "32.99-tubeyroll.31": {
+    "versionCode": 2468,
     "changelog": [
-      "Watch Modes: Relax, Learning, and Music Home feeds and playback presets.",
-      "Continue Watching time-left badges and stronger local resume saving.",
-      "Up Next reordering and saved queues, quick channel controls, and playback recovery."
+      "Updated the native player for video startup, live playback and recovery from interruptions.",
+      "Continue Watching hides videos with less than a minute left. They stay in History.",
+      "The list refreshes when you return from playback."
     ]
   }
 }

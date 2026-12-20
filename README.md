@@ -2,17 +2,20 @@
 
 TubeyRoll is an experimental Android TV / Fire TV adaptation of [SmartTube](https://github.com/yuliskov/SmartTube). This repository hosts TubeyRoll's beta APK downloads and release notes. It is not affiliated with or endorsed by the SmartTube project or YouTube.
 
-## Install
+## Install or update
 
-Install the [current `.30` beta APK](https://github.com/MadeByGoodTools/TubeyRoll/releases/download/v32.47-tubeyroll.30-beta/TubeyRoll-Firestick-v2467-debug.apk) from [Releases](https://github.com/MadeByGoodTools/TubeyRoll/releases). Enable installation from Downloader when Fire TV asks. The Android package is `ca.goodtools.tubeyroll.beta`, separate from SmartTube.
+**Already using TubeyRoll Beta .28 or newer?** Open **Settings → About → Check for updates**, then choose **Install update**. Keep your existing app installed to preserve settings and progress.
 
-In the Downloader app, enter **5009649** for the `.28` APK. The matching short link is [aftv.news/5009649](https://aftv.news/5009649). This code still installs `.28`, not `.30`; use the in-app update check after installing `.28`, or enter the direct `.30` release URL in Downloader.
+For a fresh install or beta .27 and earlier, download the [Android TV and Fire TV APK, version 32.99-tubeyroll.31](https://github.com/MadeByGoodTools/TubeyRoll/releases/download/v32.99-tubeyroll.31-beta/TubeyRoll-Firestick-v2468-debug.apk). If prompted on Fire TV, allow installation from the app you used to download it.
 
-The `.28` beta introduced a TubeyRoll-only in-app update channel. The `.27` beta cannot discover `.28` on its own, so install `.28` manually once. The `.29` beta added Up Next; `.30` adds Watch Modes, improved Continue Watching, saved/reorderable queues, quick channel controls, and playback recovery. Keep the same package and signing key when publishing future beta APKs; Android will reject an update signed with a different key.
+**Downloader code [5009649](https://aftv.news/5009649)** installs beta .28. After installing it, use the in-app update check above to get .31.
 
-Check the release page for the newest beta before installing manually.
+## What's new in beta .31
 
-This is a **debug-signed beta**, not a production release. Sign-in, playback on every TV, and all remote-control behavior have not been verified across devices. Only download from this repository or the Good Tools site, and check the release notes before updating.
+- Updated the native player with changes from [SmartTube 32.99 Stable](https://github.com/yuliskov/SmartTube/releases/tag/32.99s) for video startup, live playback and recovery from interruptions.
+- Continue Watching refreshes when you return from playback and hides videos with less than a minute left. They stay in History.
+
+This **debug-signed beta** uses the package `ca.goodtools.tubeyroll.beta`, separate from SmartTube. Playback on a physical Fire TV remains unverified for this build. See [Releases](https://github.com/MadeByGoodTools/TubeyRoll/releases) for release notes and checksums.
 
 ## Attribution
 
